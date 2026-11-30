@@ -1,0 +1,17 @@
+services:
+  postgres:
+    image: postgres:16
+    container_name: quoteflow-postgres
+    restart: unless-stopped
+    ports:
+      - "5432:5432"
+    environment:
+      POSTGRES_USER: quoteflow
+      POSTGRES_PASSWORD: quoteflow_dev_password
+      POSTGRES_DB: quoteflow
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+      - ./backend/db/init.sql:/docker-entrypoint-initdb.d/init.sql:ro
+
+volumes:
+  postgres_data:

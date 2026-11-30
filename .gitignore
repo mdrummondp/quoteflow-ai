@@ -1,0 +1,28 @@
+# Environment variables — NEVER commit
+.env
+backend/.env
+frontend/.env
+
+# Dependencies
+**/node_modules/
+
+# Build output
+**/dist/
+backend/dist/
+frontend/dist/
+
+# TypeScript build cache
+*.tsbuildinfo
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/settings.json
+*.swp
+
+# Docker volumes
+postgres_data/
+
+# Logs
+*.log
+npm-debug.log*
