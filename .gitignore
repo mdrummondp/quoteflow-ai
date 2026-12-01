@@ -11,6 +11,9 @@ frontend/.env
 backend/dist/
 frontend/dist/
 
+# Vercel CLI
+**/.vercel/
+
 # TypeScript build cache
 *.tsbuildinfo
 

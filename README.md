@@ -350,11 +350,7 @@ Pull requests são bem-vindos! Para mudanças maiores, abra uma issue primeiro p
 
 ## 📄 Licença
 
-MIT © 2025
+© 2026
 
 ---
 
-<div align="center">
-  <strong>Desenvolvido com ❤️ para demonstrar IA Generativa aplicada a problemas reais de negócio B2B</strong><br>
-  <sub>Stack: Node.js · TypeScript · React · PostgreSQL · Gemini AI · Docker · Vercel · Render · Neon</sub>
-</div>

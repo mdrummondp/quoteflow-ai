@@ -15,9 +15,14 @@ const allowedOrigins = process.env.CORS_ORIGIN
       .filter(Boolean)
   : null;
 
+const corsOrigin =
+  !allowedOrigins || allowedOrigins.length === 0 || allowedOrigins.includes('*')
+    ? true
+    : allowedOrigins;
+
 app.use(
   cors({
-    origin: allowedOrigins && allowedOrigins.length > 0 ? allowedOrigins : true,
+    origin: corsOrigin,
   })
 );
 app.use(express.json());
